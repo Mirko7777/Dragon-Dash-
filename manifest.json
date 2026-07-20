@@ -1,0 +1,15 @@
+{
+  "name": "Dragon Dash",
+  "short_name": "Dragon Dash",
+  "description": "A Flappy-Bird-style dragon flying game with skins and boss fights",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a0a12",
+  "theme_color": "#1a0a12",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
